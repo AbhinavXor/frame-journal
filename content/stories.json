@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "quiet-side",
+    "category": "Architecture",
+    "title": "The quiet side of extraordinary.",
+    "deck": "Exploring the relationship between space, silence and the way we live.",
+    "image": "quiet.jpg",
+    "alt": "Fictional limestone residence set against mountains in late afternoon light",
+    "minutes": 5,
+    "date": "2026-12-08",
+    "body": [
+      "There is a particular kind of architecture that asks very little of the person who enters it. It does not announce itself through ornament or scale alone. Instead, it gives the visitor room to notice the light, the temperature of a surface and the distance between one object and another.",
+      "A room can be shaped by what has been left out. An opening that frames the horizon, a wall that holds the afternoon sun and a sheltered threshold can do more than a crowded collection of gestures. The task is not to remove everything, but to decide what deserves to remain.",
+      "Material matters because it changes over time. Concrete carries the traces of its construction; timber darkens; a polished floor records the passage of feet. A thoughtful building makes room for these changes rather than trying to conceal them.",
+      "The pavilion illustrated here is an imagined study, not a documented building. Its geometry is deliberately simple: a heavy horizontal plane, an open threshold and an uninterrupted view. It invites us to consider whether the most generous thing a building can offer is sometimes an unprogrammed moment."
+    ]
+  },
+  {
+    "slug": "space-to-think",
+    "category": "Interiors",
+    "title": "A space to think.",
+    "deck": "On the small decisions that make a room feel generous.",
+    "image": "space.jpg",
+    "alt": "A leather and timber chair beside linen curtains and a stone pedestal",
+    "minutes": 4,
+    "date": "2026-12-07",
+    "body": [
+      "A good room is not necessarily an empty room. It is a place where objects have enough distance from one another to be understood. A low seat, a table and a patch of daylight can establish a rhythm without dictating how the room must be used.",
+      "Begin with the activity rather than the furniture. Where does someone put down a book? Where is the light strongest in the morning? What can be reached without standing? These ordinary questions often produce better interiors than a search for a recognizable style.",
+      "Texture introduces another kind of detail. A matte surface absorbs light differently from a polished one, and a textile can soften the acoustics of a hard room. A restrained palette need not feel austere when materials have depth.",
+      "The imagined interior in this story is a study in proportion. Its limited collection of objects leaves room for the people who might eventually inhabit it."
+    ]
+  },
+  {
+    "slug": "beyond-function",
+    "category": "Design",
+    "title": "Beyond function.",
+    "deck": "What an everyday object can tell us about the value of restraint.",
+    "image": "object.jpg",
+    "alt": "A sculptural black timber chair and a ceramic vessel on a stone pedestal",
+    "minutes": 3,
+    "date": "2026-12-06",
+    "body": [
+      "A chair is an uncomplicated proposition: it must support a person. Yet the choices required to make one are far from simple. The angle of the back, the height of the seat and the way the components meet affect both the experience and the life of the object.",
+      "The most interesting details often belong to the parts we rarely see. A connection that can be repaired or a component that can be replaced may matter more over decades than an unusual silhouette.",
+      "Design becomes interesting when these practical decisions produce an expressive whole. Function and character are not enemies. An object can be useful, economical and memorable at the same time.",
+      "Our illustrated chair is a geometric concept rather than a manufactured product. It asks how far a familiar form can be reduced before its purpose becomes uncertain."
+    ]
+  },
+  {
+    "slug": "art-of-noticing",
+    "category": "Culture",
+    "title": "The art of noticing.",
+    "deck": "A perspective on the things we often overlook.",
+    "image": "noticing.jpg",
+    "alt": "A solitary figure in a sunlit concrete corridor",
+    "minutes": 4,
+    "date": "2026-12-05",
+    "body": [
+      "Walking through a familiar place is often an exercise in prediction. We anticipate the next corner, the crossing and the doorway. Looking closely interrupts that habit and allows the ordinary to become unfamiliar again.",
+      "A shadow travels across a wall throughout the day. The edge of a stair becomes polished through use. A handrail is positioned where someone once imagined a hand reaching. Each detail contains a small history of attention.",
+      "Keeping a record of such observations can change the way we move through a city. A photograph, a sketch or a sentence is enough. The aim is not to collect impressive objects but to become more attentive to the ones already around us.",
+      "The threshold pictured here is an original imagined scene. It uses a sequence of simple steps to make a single passage of light the subject of the composition."
+    ]
+  },
+  {
+    "slug": "somewhere-slower",
+    "category": "Travel",
+    "title": "Somewhere slower.",
+    "deck": "Finding beauty beyond the familiar rush of an itinerary.",
+    "image": "slower.jpg",
+    "alt": "An olive tree framing a terrace overlooking a blue sea",
+    "minutes": 5,
+    "date": "2026-12-04",
+    "body": [
+      "Travel is often measured in destinations, but the texture of a journey is made of intervals: an unhurried breakfast, a walk without a plan, a moment spent watching the changing color of water.",
+      "Leaving a little room in an itinerary is a practical way to experience more, not less. It makes unexpected encounters possible and gives an unfamiliar place time to become legible.",
+      "A thoughtful journey also considers the place itself. Local customs, seasonal conditions and the needs of residents should influence the choices a visitor makes. Attention is a form of respect.",
+      "This coastal pavilion is an imagined architectural illustration, not a travel destination or a property recommendation. It captures the idea of a pause between land and water."
+    ]
+  },
+  {
+    "slug": "rhythm-repetition",
+    "category": "Architecture",
+    "title": "The rhythm of repetition.",
+    "deck": "How a sequence of ordinary elements becomes a composition.",
+    "image": "rhythm.jpg",
+    "alt": "Repeating rectangular concrete openings in a quiet gallery",
+    "minutes": 4,
+    "date": "2026-12-03",
+    "body": [
+      "Repetition is one of the oldest instruments in architecture. A sequence of columns establishes a measure for the body, while openings describe a relationship between the interior and the world outside.",
+      "Small differences within a repeated system become unusually visible. A change in the width of an opening or the length of a shadow can shift the meaning of the whole arrangement.",
+      "A repeated component can also make a building easier to construct, maintain and understand. Consistency is not the opposite of invention; it is often the condition that allows a deliberate exception to matter.",
+      "The fictional gallery accompanying this essay explores that principle through a sequence of concrete openings. The structure remains still while light gives it a different pattern at every hour."
+    ]
+  }
+]
