@@ -4,7 +4,8 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 import os
-from playwright.sync_api import sync_playwright
+import re
+from playwright.sync_api import expect, sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
@@ -68,15 +69,15 @@ try:
         assert last.evaluate('el => el.getBoundingClientRect().top >= innerHeight')
         assert last.evaluate('el => el.classList.contains("frame-pending") && getComputedStyle(el).opacity === "0"')
         last.scroll_into_view_if_needed()
-        animated.wait_for_function('document.querySelectorAll("[data-story]")[5].classList.contains("frame-reveal")')
-        assert last.evaluate('el => getComputedStyle(el).animationName')=='frame-scroll-in'
-        animated.wait_for_function('getComputedStyle(document.querySelectorAll("[data-story]")[5]).opacity === "1"')
+        expect(last).to_have_class(re.compile(r"\bframe-reveal\b"), timeout=10000)
+        expect(last).to_have_css("animation-name", "frame-scroll-in")
+        expect(last).to_have_css("opacity", "1", timeout=10000)
         animated.evaluate('window.scrollTo({top:0,behavior:"instant"})')
         last.scroll_into_view_if_needed()
         assert not last.evaluate('el => el.classList.contains("frame-pending")')
         animated.emulate_media(reduced_motion='reduce')
-        animated.wait_for_function('!document.querySelector(".frame-pending")')
-        assert last.evaluate('el => getComputedStyle(el).animationName')=='none'
+        expect(animated.locator(".frame-pending")).to_have_count(0, timeout=10000)
+        expect(last).to_have_css("animation-name", "none")
         motion.close()
         assert not errors,errors
         nojs=browser.new_context(java_script_enabled=False,viewport={'width':320,'height':568});tab=nojs.new_page();tab.goto(base+'/index.html');assert tab.locator('[data-story]:visible').count()==6;assert tab.locator('#primary-nav').is_visible();nojs.close()
