@@ -35,6 +35,7 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: read
+      actions: read
       pages: write
       id-token: write
     environment:
@@ -50,5 +51,24 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Verify Pages artifact availability
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          for attempt in {1..12}; do
+            count="$(gh api               "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100"               --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length')" || count=0
+
+            if [[ "$count" == "1" ]]; then
+              echo "PASS: Pages artifact available."
+              exit 0
+            fi
+
+            sleep 5
+          done
+
+          echo "ERROR: Pages artifact unavailable."
+          exit 1
+
       - uses: actions/deploy-pages@v4
         id: deployment
